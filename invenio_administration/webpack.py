@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2019-2025 CERN.
+# SPDX-FileCopyrightText: 2019-2026 CERN.
 # SPDX-FileCopyrightText: 2019-2022 Northwestern University.
 # SPDX-FileCopyrightText: 2022 TU Wien.
 # SPDX-FileCopyrightText: 2022 Graz University of Technology.
@@ -57,22 +57,6 @@ theme = WebpackThemeBundle(
                 "@js/invenio_administration": "js/invenio_administration",
                 "@translations/invenio_administration": "translations/invenio_administration",
             },
-            copy=[
-                # Copy some assets into "static/dist", as Hugerte requires that
-                # Note that the base path for all entries is the `config.json` directory
-                {
-                    "from": "../node_modules/hugerte/skins/content/default/content.css",
-                    "to": build_static_path("dist/js/skins/content/default"),
-                },
-                {
-                    "from": "../node_modules/hugerte/skins/ui/oxide/skin.min.css",
-                    "to": build_static_path("dist/js/skins/ui/oxide"),
-                },
-                {
-                    "from": "../node_modules/hugerte/skins/ui/oxide/content.min.css",
-                    "to": build_static_path("dist/js/skins/ui/oxide"),
-                },
-            ],
         ),
     },
 )
