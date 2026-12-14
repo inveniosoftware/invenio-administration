@@ -6,19 +6,7 @@
 
 """JS/CSS Webpack bundles for theme."""
 
-import os
-
-from flask import current_app
 from invenio_assets.webpack import WebpackThemeBundle
-from werkzeug.local import LocalProxy
-
-
-def build_static_path(subpath):
-    """Return a lazy loaded path under `COLLECT_STATIC_ROOT`."""
-    return LocalProxy(
-        lambda: os.path.join(current_app.config["COLLECT_STATIC_ROOT"], subpath)
-    )
-
 
 theme = WebpackThemeBundle(
     __name__,
