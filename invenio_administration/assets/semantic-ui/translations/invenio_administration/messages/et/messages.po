@@ -1,4 +1,3 @@
-# 
 # Translators:
 # Mart Jantson, 2022
 # Martin Jantson <martinjantson97@gmail.com>, 2025
@@ -6,11 +5,11 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: i18next-conv\n"
-"POT-Creation-Date: 2025-07-08T19:19:07.985Z\n"
+"POT-Creation-Date: 2026-06-22T20:44:31.114Z\n"
 "PO-Revision-Date: 2022-10-12 07:22+0000\n"
 "Last-Translator: Martin Jantson <martinjantson97@gmail.com>, 2025\n"
 "Language-Team: Estonian (https://app.transifex.com/inveniosoftware/teams/23537/et/)\n"
-"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Language: et\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
@@ -82,9 +81,6 @@ msgstr "Otsi"
 msgid "Search ..."
 msgstr "Otsi..."
 
-msgid "There is no resources in this category."
-msgstr "Selles kategoorias pole ressursse."
-
 msgid "No matching resources found."
 msgstr "Ühtegi sobivat ressurssi ei leitud."
 
@@ -104,3 +100,6 @@ msgstr "tulemust lehel"
 
 msgid "Actions"
 msgstr "Tegevused"
+
+msgid "There are no resources in this category."
+msgstr ""
