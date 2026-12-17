@@ -1,6 +1,7 @@
 /*
  * SPDX-FileCopyrightText: 2022 CERN.
  * SPDX-FileCopyrightText: 2024 KTH Royal Institute of Technology.
+ * SPDX-FileCopyrightText: 2026 KTH Royal Institute of Technology.
  * SPDX-License-Identifier: MIT
  */
 
@@ -29,7 +30,10 @@ const SearchEmptyResults = ({
       </Header>
       {queryString && (
         <em>
-          {i18next.t("Current search")} "{queryString}"
+          {i18next.t('Current search "{{query}}"', {
+            query: queryString,
+            interpolation: { escapeValue: false },
+          })}
         </em>
       )}
       <br />
